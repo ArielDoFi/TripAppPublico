@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "755481980165",
-    "project_id": "tripapp-6e535",
-    "storage_bucket": "tripapp-6e535.firebasestorage.app"
+    "project_number": "[TU PROJECT NUMBER]",
+    "project_id": "[TU PROJECT ID]",
+    "storage_bucket": "[TU STORAGE BUCKET]"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:755481980165:android:399b4928a1480e42265b6c",
+        "mobilesdk_app_id": "[TU MOBILE SDK APP ID]",
         "android_client_info": {
           "package_name": "com.ariel.tripapp"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCQYnGCmEwO4pQgGZhvFuelSDNFlK86qzU"
+          "current_key": "[TU API KEY]"
         }
       ],
       "services": {
